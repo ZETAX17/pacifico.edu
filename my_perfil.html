@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UPacífico Ecuador - Área personal</title>
+
+<style>
+:root{
+  --blue:#003b8f;
+  --blue-dark:#002a66;
+  --red:#a4001d;
+  --gray:#f2f3f5;
+  --text:#333;
+}
+
+*{box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{margin:0;background:var(--gray);color:var(--text)}
+
+/* TOP HEADER */
+.top-header{
+  background:white;
+  border-top:4px solid var(--red);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:10px 20px;
+}
+
+.logo{
+  font-weight:bold;
+  font-size:20px;
+  color:var(--blue);
+}
+
+.user-area{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:14px;
+}
+
+.avatar{
+  width:36px;height:36px;border-radius:50%;
+  background:#ddd;
+  display:flex;align-items:center;justify-content:center;
+  font-weight:bold;color:#666;
+}
+
+/* NAV BAR */
+.navbar{
+  background:var(--blue);
+  color:white;
+  display:flex;
+  align-items:center;
+  padding:0 15px;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.nav-item{
+  padding:12px 10px;
+  cursor:pointer;
+  font-size:14px;
+}
+
+.nav-item.active{
+  background:var(--red);
+}
+
+.search-btn{
+  margin-left:auto;
+  background:var(--red);
+  padding:10px 14px;
+}
+
+/* MAIN GRID */
+.main{
+  display:grid;
+  grid-template-columns:2.5fr 1fr;
+  gap:20px;
+  padding:20px;
+}
+
+/* CARDS */
+.card{
+  background:white;
+  border-radius:6px;
+  box-shadow:0 2px 6px rgba(0,0,0,.08);
+  padding:14px;
+}
+
+.card h3{
+  font-size:15px;
+  background:#eee;
+  padding:8px;
+  margin:-14px -14px 10px -14px;
+}
+
+/* COURSES */
+.course-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+  gap:15px;
+}
+
+.course{
+  background:white;
+  border-radius:6px;
+  overflow:hidden;
+  box-shadow:0 1px 4px rgba(0,0,0,.08);
+}
+
+.course-img {
+  height: 120px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eee;
+}
+
+.course-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.course-body{
+  padding:10px;
+  font-size:13px;
+}
+
+/* TIMELINE */
+.timeline-item{
+  padding:10px 0;
+  border-bottom:1px solid #ddd;
+}
+
+.date{
+  font-weight:bold;
+  color:var(--blue-dark);
+}
+
+/* SIDEBAR */
+.sidebar .card small{
+  color:gray;
+  font-size:13px;
+}
+
+/* USERS LIST */
+.user-list{
+  font-size:13px;
+  line-height:1.6;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .main{grid-template-columns:1fr}
+  .navbar{font-size:13px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="top-header">
+  <div class="logo">
+    <img src="./logo_upac.jpg" alt="" width="200">
+  </div>
+  <div class="user-area">
+    <span style="font-size: 20px; font-weight: bold;">JORDY RUBEN ORTIZ VALVERDE</span>
+    <div class="avatar">JR</div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="nav-item active">Universidad del Pacífico</div>
+  <div class="nav-item">Área personal</div>
+  <div class="nav-item">Mis cursos</div>
+  <div class="nav-item">Español - Internacional</div>
+  <div class="search-btn">🔍</div>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+  <!-- LEFT CONTENT -->
+  <div>
+
+    <!-- COURSES -->
+    <div class="card">
+  <h3>Cursos a los que se ha accedido recientemente</h3>
+
+  <div class="course-grid">
+    <div class="course">
+      <div class="course-img">
+        <img src="./im1.png" alt="Curso 1">
+      </div>
+      <div class="course-body">
+        <strong>Desarrollo Sustentable II</strong><br>
+        Facultad de Negocios y Emprendimiento
+      </div>
+    </div>
+
+    <div class="course">
+      <div class="course-img">
+        <img src="./im2.png" alt="Curso 2">
+      </div>
+      <div class="course-body">
+        <strong>Contabilidad Financiera</strong><br>
+        Facultad de Economía
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <!-- TIMELINE -->
+    <div class="card" style="margin-top:20px">
+      <h3>Línea de tiempo</h3>
+
+      <div class="timeline-item">
+        <div class="date">Lunes, 19 de enero de 2026</div>
+        <small>Cloud Computing II - HIPAA y Ética pendiente</small>
+      </div>
+
+      <div class="timeline-item">
+        <div class="date">Martes, 20 de enero de 2026</div>
+        <small>Entrega de informe financiero</small>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+
+    <div class="card">
+      <h3>Archivos privados</h3>
+      <small>No hay archivos disponibles</small>
+    </div>
+
+    <div class="card" style="margin-top:15px">
+      <h3>Usuarios en línea</h3>
+      <div class="user-list">
+        16 usuarios online<br><br>
+        • JORDY RUBEN ORTIZ VALVERDE<br>
+        • María López<br>
+        • Carlos Sánchez<br>
+        • Ana Torres<br>
+        • José Ramírez<br>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:15px">
+      <h3>Insignias recientes</h3>
+      <small>No hay insignias para mostrar</small>
+    </div>
+
+    <div class="card" style="margin-top:15px">
+      <h3>Próximos eventos</h3>
+      <small>Sábado 31 de enero - Attendance</small>
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+// JS ligero solo para demo futura si quieres dinamismo
+console.log("Panel cargado correctamente");
+</script>
+
+</body>
+</html>

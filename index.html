@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>UPacífico Ecuador - Educación en Línea</title>
+
+<style>
+:root {
+  --blue: #003b8f;
+  --red: #a4001d;
+  --light: #f4f6f9;
+  --gray: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--light);
+}
+
+/* HEADER */
+header {
+  background: white;
+  border-top: 5px solid var(--red);
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  color: var(--blue);
+}
+
+/* LOGIN BAR */
+.login-bar {
+  background: var(--blue);
+  padding: 8px 15px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.login-bar input {
+  padding: 6px;
+  border: none;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+.login-bar button {
+  background: #7fbf00;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  background: url("./office-1209640_1920.jpg") center/cover;
+  height: 260px;
+  position: relative;
+}
+
+.hero-label {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: var(--red);
+  color: white;
+  padding: 8px 14px;
+  font-weight: bold;
+}
+
+/* CONTENT */
+.container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.08);
+}
+
+.card h3 {
+  background: var(--blue);
+  color: white;
+  padding: 8px;
+  margin: -15px -15px 10px -15px;
+}
+
+/* CATEGORY */
+.categories {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.category {
+  flex: 1;
+  min-width: 120px;
+  text-align: center;
+  padding: 15px;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+}
+
+.cat-gye { background: #0093d0; }
+.cat-quito { background: var(--red); }
+
+/* SIDEBAR */
+.sidebar small {
+  color: gray;
+}
+
+/* LOGIN ALERT */
+.alert {
+  color: red;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+  header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo"><img src="./logo_upac.jpg" alt="" width="200"></div>
+  
+  <div class="login-bar" style="background: none;">
+      <input type="text" id="user" placeholder="Nombre de usuario">
+      <input type="password" id="pass" placeholder="Contraseña">
+      <button onclick="login()" style="color: white;">➤</button>
+    </div>
+</header>
+  <div class="login-bar">
+
+    </div>
+<div class="hero">
+  <div class="hero-label">EDUCACIÓN EN LÍNEA</div>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h3>Bienvenid@s</h3>
+    <p>
+      Estimada comunidad UPACÍFICO,<br><br>
+      Les damos la más cordial bienvenida al Sistema de Aulas Virtuales.
+      Esta plataforma busca fortalecer el conocimiento y las habilidades digitales
+      en nuestra comunidad académica.
+    </p>
+
+    <h3>Categorías - Aulas Virtuales</h3>
+    <div class="categories">
+      <div class="category cat-gye">GUAYAQUIL</div>
+      <div class="category cat-quito">QUITO</div>
+    </div>
+  </div>
+
+  <div class="sidebar">
+    <div class="card">
+      <h3>Calendario</h3>
+      <small>Enero 2026</small>
+      <p>L M M J V S D<br>1 2 3 4 5 6 7</p>
+    </div>
+
+    <div class="card">
+      <h3>Usuarios en línea</h3>
+      <small>17 usuarios activos</small>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function login() {
+  const user = document.getElementById("user").value.trim();
+  const pass = document.getElementById("pass").value.trim();
+
+  if (user === "jordy.ortiz" && pass === "jordy123") {
+    window.location.href = "my_perfil.html"
+  } else {
+    alert("Usuario o contraseña incorrectos");
+  }
+}
+</script>
+
+</body>
+</html>
